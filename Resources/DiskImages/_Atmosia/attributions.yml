@@ -1,0 +1,3 @@
+- files: ["bootrom.bin", "ui-hv.disk"]
+  license: "MIT"
+  copyright: 'Compiled build of `rv32-bootROM` for the Spartan project. Source available on contact (eris@erisws.com)'

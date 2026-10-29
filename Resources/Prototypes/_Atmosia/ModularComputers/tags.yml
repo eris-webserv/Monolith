@@ -1,0 +1,11 @@
+- type: Tag
+  id: SpartanMotherboard
+
+- type: Tag
+  id: SpartanCpu
+
+- type: Tag
+  id: SpartanMemory
+
+- type: Tag
+  id: SpartanDisk

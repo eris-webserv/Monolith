@@ -20,6 +20,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Content.Shared\Content.Shared.csproj" />
+    <ProjectReference Include="..\Content.Atmosia.Shared\Content.Atmosia.Shared.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="_Mono\Research\UI\" />

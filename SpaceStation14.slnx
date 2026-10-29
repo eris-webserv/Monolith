@@ -20,7 +20,9 @@
     <File Path="Directory.Packages.props" />
     <File Path="README.md" />
   </Folder>
+  <Project Path="Content.Atmosia.Client/Content.Atmosia.Client.csproj" />
   <Project Path="Content.Atmosia.Server/Content.Atmosia.Server.csproj" />
+  <Project Path="Content.Atmosia.Shared/Content.Atmosia.Shared.csproj" />
   <Project Path="Content.Benchmarks/Content.Benchmarks.csproj" />
   <Project Path="Content.Client/Content.Client.csproj">
     <BuildDependency Project="RobustToolbox/Lidgren.Network/Lidgren.Network.csproj" />

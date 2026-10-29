@@ -1,0 +1,87 @@
+- type: entity
+  parent: [BaseMachinePowered, ConstructibleMachine]
+  id: SpartanModularServer
+  suffix: 10 MHz, 64 MiB, No disks
+  name: modular server
+  components:
+  - type: ModularServer
+    motherboardContainer: machine_parts
+    diskSlots: [disk_0, disk_1]
+  - type: FrameDIndicators
+    lights:
+    - port: 3
+      layer: frameDTop
+      offset: 0.046875, -0.078125
+    - port: 4
+      layer: frameDBottom
+      offset: 0.046875, -0.109375
+  - type: Machine
+    board: SpartanServerCircuitboard
+  - type: Sprite
+    sprite: Structures/Machines/telecomms.rsi
+    layers:
+    - state: icon
+    - state: unlit
+      shader: unshaded
+      visible: false
+      map: [power]
+    - state: panel
+      visible: false
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+    - map: [frameDTop]
+      shader: unshaded
+    - map: [frameDBottom]
+      shader: unshaded
+  - type: Transform
+    anchored: true
+  - type: WiresPanel
+  - type: WiresVisuals
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.ModularServerVisuals.Powered:
+        power:
+          True: { visible: true }
+          False: { visible: false }
+  - type: ItemSlots
+    slots:
+      disk_0:
+        whitelist:
+          tags: [SpartanDisk]
+      disk_1:
+        whitelist:
+          tags: [SpartanDisk]
+  - type: ContainerContainer
+    containers:
+      machine_board: !type:Container {}
+      machine_parts: !type:Container {}
+      disk_0: !type:ContainerSlot {}
+      disk_1: !type:ContainerSlot {}
+
+- type: entity
+  parent: BaseMachineCircuitboard
+  id: SpartanServerCircuitboard
+  suffix: Server
+  name: server circuit board
+  components:
+  - type: MachineBoard
+    prototype: SpartanModularServer
+    requirements:
+      Capacitor: 3
+    stackRequirements:
+      Cable: 10
+      Bluespace: 1
+    tagRequirements:
+      SpartanMotherboard:
+        amount: 1
+        defaultPrototype: SpartanMotherboardFilled
+
+- type: entity
+  parent: SpartanModularServer
+  id: SpartanModularServerFilled
+  suffix: 10 MHz, 64 MiB, Blinkenlights HV
+  components:
+  - type: ItemSlots
+    slots:
+      disk_0:
+        startingItem: SpartanDiskDebug

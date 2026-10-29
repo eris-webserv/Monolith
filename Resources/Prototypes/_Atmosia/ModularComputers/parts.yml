@@ -1,0 +1,188 @@
+- type: entity
+  parent: BaseItem
+  id: SpartanMotherboard
+  suffix: Empty
+  name: motherboard
+  description: A substrate for holding a set of components to be put into a server during construction.
+  components:
+  - type: ModularMotherboard
+    cpuSlot: cpu
+    memorySlots: [memory_0, memory_1]
+  - type: Tag
+    tags: [SpartanMotherboard]
+  - type: Item
+    size: Normal
+  - type: Sprite
+    sprite: Objects/Misc/module.rsi
+    layers:
+    - state: generic
+    - sprite: Objects/Misc/stock_parts.rsi
+      map: [cpu]
+      visible: false
+      scale: 0.4, 0.4
+      offset: -0.15, 0
+    - sprite: Objects/Misc/stock_parts.rsi
+      map: [memory_0]
+      visible: false
+      scale: 0.4, 0.4
+      offset: 0.12, 0.12
+    - sprite: Objects/Misc/stock_parts.rsi
+      map: [memory_1]
+      visible: false
+      scale: 0.4, 0.4
+      offset: 0.12, -0.12
+  - type: Appearance
+  - type: ESItemMapper
+    mappings:
+      cpu:
+      - containerId: cpu
+        state: rom1
+        whitelist:
+          tags: [SpartanCpu]
+      memory_0:
+      - containerId: memory_0
+        state: rom2
+        whitelist:
+          tags: [SpartanMemory]
+      memory_1:
+      - containerId: memory_1
+        state: rom2
+        whitelist:
+          tags: [SpartanMemory]
+  - type: ItemSlots
+    slots:
+      cpu:
+        whitelist:
+          tags: [SpartanCpu]
+      memory_0:
+        whitelist:
+          tags: [SpartanMemory]
+      memory_1:
+        whitelist:
+          tags: [SpartanMemory]
+  - type: ContainerContainer
+    containers:
+      cpu: !type:ContainerSlot {}
+      memory_0: !type:ContainerSlot {}
+      memory_1: !type:ContainerSlot {}
+
+- type: entity
+  parent: BaseItem
+  id: SpartanCpu
+  suffix: 10 MHz
+  name: processor
+  description: The core component of a server.
+  components:
+  - type: ModularCpu
+    clockRate: 10000000
+    bootRom: /DiskImages/_Atmosia/bootrom.bin
+  - type: Tag
+    tags: [SpartanCpu]
+  - type: Item
+    size: Tiny
+  - type: Sprite
+    sprite: Objects/Misc/stock_parts.rsi
+    state: rom1
+
+- type: entity
+  parent: BaseItem
+  id: SpartanMemory
+  suffix: 32 MiB
+  name: memory module
+  description: One of the primary components of a server.
+  components:
+  - type: ModularMemory
+    capacity: 33554432
+  - type: Tag
+    tags: [SpartanMemory]
+  - type: Item
+    size: Tiny
+  - type: Sprite
+    sprite: Objects/Misc/stock_parts.rsi
+    state: rom2
+
+- type: entity
+  parent: BaseItem
+  id: SpartanDisk
+  suffix: Blank
+  name: storage drive
+  description: A standard "Tritium" model solid-state storage drive.
+  components:
+  - type: ModularDisk
+  - type: Tag
+    tags: [SpartanDisk]
+  - type: Item
+    size: Small
+  - type: Sprite
+    sprite: Objects/Misc/stock_parts.rsi
+    state: hdd1
+
+- type: entity
+  parent: SpartanDisk
+  id: SpartanDiskDebug
+  suffix: Blinkenlights HV
+  components:
+  - type: ModularDisk
+    image: /DiskImages/_Atmosia/ui-hv.disk
+
+- type: entity
+  parent: SpartanMemory
+  id: SpartanMemory16MiB
+  suffix: 16 MiB
+  components:
+  - type: ModularMemory
+    capacity: 16777216
+
+- type: entity
+  parent: SpartanMemory
+  id: SpartanMemory8MiB
+  suffix: 8 MiB
+  components:
+  - type: ModularMemory
+    capacity: 8388608
+
+- type: entity
+  parent: SpartanMemory
+  id: SpartanMemory4MiB
+  suffix: 4 MiB
+  components:
+  - type: ModularMemory
+    capacity: 4194304
+
+- type: entity
+  parent: SpartanCpu
+  id: SpartanCpu5MHz
+  suffix: 5 MHz
+  components:
+  - type: ModularCpu
+    clockRate: 5000000
+
+- type: entity
+  parent: SpartanCpu
+  id: SpartanCpu2MHz
+  suffix: 2 MHz
+  components:
+  - type: ModularCpu
+    clockRate: 2000000
+
+- type: entity
+  parent: SpartanCpu
+  id: SpartanCpu1MHz
+  suffix: 1 MHz
+  components:
+  - type: ModularCpu
+    clockRate: 1000000
+
+- type: entity
+  parent: SpartanMotherboard
+  id: SpartanMotherboardFilled
+  suffix: 10 MHz, 64 MiB
+  components:
+  - type: ItemSlots
+    slots:
+      cpu:
+        startingItem: SpartanCpu
+      memory_0:
+        startingItem: SpartanMemory
+      memory_1:
+        startingItem: SpartanMemory

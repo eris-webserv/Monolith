@@ -7,6 +7,9 @@ namespace Content.Atmosia.Server.ModularComputers.Components;
 [RegisterComponent]
 public sealed partial class ModularDiskComponent : Component
 {
-    [DataField(required: true)]
-    public ResPath Image;
+    [DataField(readOnly: true)]
+    public ResPath? Image;
+
+    [DataField]
+    public byte[]? Data;
 }

@@ -21,11 +21,35 @@ public sealed class Machine : IDisposable
     private Exception? _callbackError;
     private bool _inCall;
 
-    public Machine(byte[] bootrom, uint hartId = 0, uint pmpEntries = 16)
+    public HardwareConfiguration Configuration { get; }
+
+    public Machine(byte[] bootrom) : this(new HardwareConfiguration {
+        Cpu = new CpuConfiguration { BootRom = bootrom }
+    }) { }
+
+    public Machine(HardwareConfiguration hardware)
     {
-        using var rom = bootrom.Slice();
-        _handle = Check(Interop.spartan_create(rom,
-            new MachineConfig { hart_id = hartId, pmp_entries = pmpEntries }));
+        ArgumentNullException.ThrowIfNull(hardware);
+        ArgumentNullException.ThrowIfNull(hardware.Cpu);
+        if (hardware.Cpu.ClockRate == 0) throw new ArgumentOutOfRangeException(nameof(hardware));
+        Configuration = hardware with {
+            Cpu = hardware.Cpu with { BootRom = hardware.Cpu.BootRom.ToArray() },
+            Devices = Array.AsReadOnly(hardware.Devices.ToArray())
+        };
+        using var rom = Configuration.Cpu.BootRom.Slice();
+        _handle = Check(Interop.spartan_create(rom, new MachineConfig {
+            hart_id = hardware.Cpu.HartId, pmp_entries = hardware.Cpu.PmpEntries, ram_bytes = hardware.MemoryBytes
+        }));
+        try
+        {
+            foreach (var attachment in Configuration.Devices) Attach(attachment.Port, attachment.Device);
+        }
+        catch (Exception error)
+        {
+            try { Dispose(); }
+            catch (Exception cleanup) { throw new AggregateException(error, cleanup); }
+            throw;
+        }
     }
 
     private void RangeReady()

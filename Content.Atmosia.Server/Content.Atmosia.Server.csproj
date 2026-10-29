@@ -13,6 +13,7 @@
   <Import Project="../MSBuild/Spartan.props" />
   <ItemGroup>
     <ProjectReference Include="../Content.Server/Content.Server.csproj" />
+    <ProjectReference Include="../Content.Atmosia.Shared/Content.Atmosia.Shared.csproj" />
   </ItemGroup>
   <Import Project="../RobustToolbox/MSBuild/Robust.Properties.targets" />
 </Project>
