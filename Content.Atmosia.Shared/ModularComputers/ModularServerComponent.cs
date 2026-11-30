@@ -23,7 +23,7 @@ public sealed partial class ModularServerComponent : Component
     public SoundSpecifier ClickSound = new SoundPathSpecifier("/Audio/Machines/button.ogg");
 
     [DataField]
-    public SoundSpecifier StartupSound = new SoundPathSpecifier("/Audio/Machines/twobeep.ogg");
+    public SoundSpecifier StartupSound = new SoundPathSpecifier("/Audio/_Atmosia/Machines/server_startup.ogg");
 }
 
 [Serializable, NetSerializable]

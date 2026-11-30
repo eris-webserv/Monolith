@@ -85,3 +85,8 @@
     slots:
       disk_0:
         startingItem: SpartanDiskDebug
+        whitelist:
+          tags: [SpartanDisk]
+      disk_1:
+        whitelist:
+          tags: [SpartanDisk]

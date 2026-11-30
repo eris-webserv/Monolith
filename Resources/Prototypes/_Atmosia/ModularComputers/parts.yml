@@ -182,7 +182,13 @@
     slots:
       cpu:
         startingItem: SpartanCpu
+        whitelist:
+          tags: [SpartanCpu]
       memory_0:
         startingItem: SpartanMemory
+        whitelist:
+          tags: [SpartanMemory]
       memory_1:
         startingItem: SpartanMemory
+        whitelist:
+          tags: [SpartanMemory]

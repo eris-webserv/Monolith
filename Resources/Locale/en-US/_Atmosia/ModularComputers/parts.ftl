@@ -1,11 +1,11 @@
 spartan-toggle-power = Toggle Power
 
-spartan-memory-examine = This module allows for {$capacity} of memory to be used.
-spartan-cpu-examine = This module allows for an internal clockrate of {$clockrate}
+spartan-memory-examine = This module provides {$capacity} of memory.
+spartan-cpu-examine = This module provides an internal clockrate of {$clockrate}
 spartan-disk-examine-empty = The data indicator light is off; it doesn't have anything on it.
 spartan-disk-examine-written = The data indicator light is on; this disk has something written on it.
 
-spartan-motherboard-cpu = There is a CPU inserted. The inserted module allows for speeds of {$clockrate}.
+spartan-motherboard-cpu = There is a CPU inserted. The inserted module provides speeds of {$clockrate}.
 spartan-motherboard-cpu-empty = There is no CPU inserted.
 spartan-motherboard-memory = { $count ->
     [0] There are no RAM modules inserted.
