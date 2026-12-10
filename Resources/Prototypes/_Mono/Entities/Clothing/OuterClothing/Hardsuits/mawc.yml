@@ -175,8 +175,8 @@
     onUse: false
     predictable: false
   - type: ClothingSpeedModifier
-    walkModifier: 0.95
-    sprintModifier: 0.95
+    walkModifier: 0.88
+    sprintModifier: 0.88
   - type: HeldSpeedModifier
   - type: ToggleableClothing
     requiredSlot: outerclothing

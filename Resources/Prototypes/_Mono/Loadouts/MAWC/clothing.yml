@@ -66,20 +66,20 @@
 - type: loadoutGroup
   id: MAWCOuterClothingInitiate
   name: loadout-group-contractor-outerclothing
-  hidden: true
   minLimit: 1
   loadouts:
   - MAWCTermite
+  - MAWCZero
   fallbacks:
   - MAWCTermite
 
 - type: loadoutGroup
   id: MAWCOuterClothingCarpenter
   name: loadout-group-contractor-outerclothing
-  hidden: true
   minLimit: 1
   loadouts:
   - MAWCCarpenter
+  - MAWCZero
   fallbacks:
   - MAWCCarpenter
 
@@ -89,6 +89,7 @@
   minLimit: 1
   loadouts:
   - MAWCWeaver
+  - MAWCZero
   - MAWCWidowmaker
   fallbacks:
   - MAWCWidowmaker
@@ -123,3 +124,8 @@
   id: MAWCTermite
   equipment:
     outerClothing: ClothingOuterHardsuitMAWCTermite
+
+- type: loadout
+  id: MAWCZero
+  equipment:
+    outerClothing: ClothingOuterHardsuitMAWCZero
