@@ -96,7 +96,7 @@
 
 - type: loadoutGroup
   id: MAWCOuterClothingSeraph
-  name: loadout-group-contractor-
+  name: loadout-group-contractor-outerclothing
   hidden: true
   minLimit: 1
   loadouts:
