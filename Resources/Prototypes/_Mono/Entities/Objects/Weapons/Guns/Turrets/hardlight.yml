@@ -6,7 +6,11 @@
   - WeaponTurretLaserTSFMC
   components:
   - type: Sprite
-    sprite: _NF/Objects/Weapons/Guns/Turrets/laser.rsi
+    sprite: _Mono/Objects/Weapons/Guns/Turrets/mawc.rsi
+    drawdepth: Mobs
+    layers:
+    - state: base
+    - state: MAWCturret_glow
   - type: Gun
     fireRate: 2
     soundGunshot:
@@ -29,10 +33,11 @@
   abstract: true
   components:
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Sentries/sentry.rsi
+    sprite: _Mono/Objects/Weapons/Guns/Turrets/mawc.rsi
     drawdepth: Mobs
     layers:
-    - state: normal_uac_sentry # TODO - new sprites
+    - state: base
+    - state: MAWCturret_glow
   - type: InteractionPopup
     interactDelay: 0.2
     successChance: 0.8
@@ -142,10 +147,10 @@
     doAfter: 5
     removeOnInteract: true
   - type: Sprite
-    sprite: _Mono/Objects/Weapons/Sentries/sentry.rsi
-    state: normal_uac_sentry_handheld
+    sprite: _Mono/Objects/Weapons/Guns/Turrets/mawc.rsi
+    state: packed
   - type: Item
     size: Ginormous
     shape:
     - 0,0,3,3
-    sprite: _Mono/Objects/Weapons/Sentries/sentry.rsi
+    sprite: _Mono/Objects/Weapons/Guns/Turrets/mawc.rsi
