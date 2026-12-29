@@ -65,11 +65,11 @@
     speaks:
     - Draconic
     - Hydraspeak
+    - Serunomadi
     understands:
-    - TauCetiBasic
-    - RobotTalk
     - Hydraspeak
     - Draconic
+    - Serunomadi
   - type: ReplacementAccent
     accent: Draconic
   - type: Company

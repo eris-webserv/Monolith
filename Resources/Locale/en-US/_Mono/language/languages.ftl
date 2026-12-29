@@ -23,6 +23,6 @@ language-Classical-name = Classical
 chat-language-Classical-name = Classical
 language-Classical-description = Wait a minute, this is just Old Terran Greek!
 
-language-serunomadi-name = Seru-Nomad'i
-chat-language-serunomadi-name = Seru-Nomad'i
-language-serunomadi-description = The language of MAWC.
+language-Serunomadi-name = Seru-Nomad'i
+chat-language-Serunomadi-name = Seru-Nomad'i
+language-Serunomadi-description = The language of MAWC.

@@ -338,11 +338,13 @@
     - RobotTalk
     - Hydraspeak
     - Draconic
+    - Serunomadi
     understands:
     - TauCetiBasic
     - RobotTalk
     - Hydraspeak
     - Draconic
+    - Serunomadi
   - type: CollectiveMind
     channels:
     - Binary

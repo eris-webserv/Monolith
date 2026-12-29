@@ -35,6 +35,11 @@
     components:
     - type: NpcFactionMember
       factions: [MAWC]
+  - !type:AddLanguageSpecial
+    languagesSpoken:
+    - Serunomadi
+    languagesUnderstood:
+    - Serunomadi
 
 - type: job
   id: MAWCCarpenter
@@ -71,6 +76,15 @@
     components:
     - type: NpcFactionMember
       factions: [MAWC]
+  - !type:AddLanguageSpecial
+    languagesSpoken:
+    - Serunomadi
+    - Hydraspeak
+    - Draconic
+    languagesUnderstood:
+    - Serunomadi
+    - Hydraspeak
+    - Draconic
 
 - type: job
   id: MAWCAcolyte
@@ -107,6 +121,15 @@
     components:
     - type: NpcFactionMember
       factions: [MAWC]
+  - !type:AddLanguageSpecial
+    languagesSpoken:
+    - Serunomadi
+    - Hydraspeak
+    - Draconic
+    languagesUnderstood:
+    - Serunomadi
+    - Hydraspeak
+    - Draconic
 
 - type: job
   id: MAWCSeraph
@@ -146,6 +169,15 @@
     components:
     - type: NpcFactionMember
       factions: [MAWC]
+  - !type:AddLanguageSpecial
+    languagesSpoken:
+    - Serunomadi
+    - Hydraspeak
+    - Draconic
+    languagesUnderstood:
+    - Serunomadi
+    - Hydraspeak
+    - Draconic
 
 - type: startingGear
   id: MAWCGear
