@@ -38,8 +38,12 @@
   - !type:AddLanguageSpecial
     languagesSpoken:
     - Serunomadi
+    - Hydraspeak
+    - Draconic
     languagesUnderstood:
     - Serunomadi
+    - Hydraspeak
+    - Draconic
 
 - type: job
   id: MAWCCarpenter
