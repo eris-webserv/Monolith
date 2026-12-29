@@ -72,6 +72,7 @@
     - Dead
   - type: Rattle
     radioChannel: "Mawc"
+    language: "serunomadi"
 
 - type: entity
   parent: BaseSubdermalImplant
