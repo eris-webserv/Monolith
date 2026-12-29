@@ -71,7 +71,7 @@
     - Draconic
     - Serunomadi
   - type: ReplacementAccent
-    accent: Draconic
+    accent: kobold
   - type: Company
     companyName: MAWC
   - type: AutoImplant

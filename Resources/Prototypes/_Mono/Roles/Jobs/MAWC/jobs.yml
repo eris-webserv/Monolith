@@ -224,3 +224,6 @@
 
 - type: playTimeTracker
   id: JobMAWCSeraph
+
+- type: playTimeTracker
+  id: JobMAWCBorg

@@ -35,7 +35,7 @@
             acts: [ "Destruction" ]
   - type: Construction
     deconstructionTarget: null
-    graph: WeaponTurretLaserMAWCLaserPackingGraph
+    graph: WeaponTurretLaserMAWCPackingGraph
     node: WeaponTurretMAWCPackedLaser
   - type: NPCImprintingOnSpawnBehaviour
     whitelist:
@@ -181,7 +181,7 @@
   - WeaponTurretMAWCPacked
   components:
   - type: SpawnAfterInteract
-    prototype: WeaponTurretLaserMAWCLaser
+    prototype: WeaponTurretLaserMAWC
     doAfter: 5
     removeOnInteract: true
 
@@ -204,7 +204,7 @@
         doAfter: 14
 
 - type: constructionGraph # deconstruction graph
-  id: WeaponTurretLaserMAWCLaserPackingGraph
+  id: WeaponTurretLaserMAWCPackingGraph
   start: WeaponTurretMAWCPackedLaser
   graph:
   - node: WeaponTurretMAWCPackedLaser
