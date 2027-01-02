@@ -40,22 +40,96 @@
   position: 3, -18
 
 - type: technology
-  id: MAWCWeaponsBasic
-  name: research-technology-mawc-weapons-basic
-  entityIcon: WeaponSubMachineGunMAWCFlanker
+  id: MAWCTechnologyBasic
+  name: research-technology-mawc-technology-basic
+  entityIcon: SheetSteel
   discipline: MAWC
   tier: 2
-  cost: 35000
+  cost: 25000
   recipeUnlocks:
-  - WeaponRifleMAWCFulcrumMAWC
-  - WeaponSubMachineGunMAWCFlankerMAWC
-  - WeaponShotgunMAWCIntruderMAWC
-  - BorgModuleMAWCStandardAssault
-  - BorgModuleMAWCStandardCQC
+  - BorgModuleMAWCStandardAssaultMini
   - BorgModuleMAWCStandardAssaultToolkit
   technologyPrerequisites:
   - UniversalMaterialResearchT2
-  position: 6, -16
+  position: 7, -16
+
+- type: technology
+  id: MAWCWeaponsBasicCyborgCQC
+  name: research-technology-mawc-weapons-basic-cyborg-cqc
+  entityIcon: BorgModuleMAWCStandardCQC
+  discipline: MAWC
+  tier: 2
+  cost: 5000
+  recipeUnlocks:
+  - BorgModuleMAWCStandardCQC
+  technologyPrerequisites:
+  - MAWCTechnologyBasic
+  position: 8, -15
+
+- type: technology
+  id: MAWCWeaponsBasicCyborgAssault
+  name: research-technology-mawc-weapons-basic-cyborg-assault
+  entityIcon: BorgModuleMAWCStandardAssault
+  discipline: MAWC
+  tier: 2
+  cost: 5000
+  recipeUnlocks:
+  - BorgModuleMAWCStandardAssault
+  technologyPrerequisites:
+  - MAWCTechnologyBasic
+  position: 8, -14
+
+- type: technology
+  id: MAWCWeaponsBasicFlanker
+  name: research-technology-mawc-weapons-basic-flanker
+  entityIcon: WeaponSubMachineGunMAWCFlanker
+  discipline: MAWC
+  tier: 2
+  cost: 3000
+  recipeUnlocks:
+  - WeaponSubMachineGunMAWCFlankerMAWC
+  technologyPrerequisites:
+  - MAWCTechnologyBasic
+  position: 9, -15
+
+- type: technology
+  id: MAWCWeaponsBasicIntruder
+  name: research-technology-mawc-weapons-basic-intruder
+  entityIcon: WeaponShotgunMAWCIntruder
+  discipline: MAWC
+  tier: 2
+  cost: 3000
+  recipeUnlocks:
+  - WeaponShotgunMAWCIntruderMAWC
+  technologyPrerequisites:
+  - MAWCTechnologyBasic
+  position: 10, -15
+
+- type: technology
+  id: MAWCWeaponsBasicFulcrum
+  name: research-technology-mawc-weapons-basic-fulcrum
+  entityIcon: WeaponRifleMAWCFulcrum
+  discipline: MAWC
+  tier: 2
+  cost: 3000
+  recipeUnlocks:
+  - WeaponRifleMAWCFulcrumMAWC
+  technologyPrerequisites:
+  - MAWCTechnologyBasic
+  position: 11, -15
+
+- type: technology
+  id: MAWCWeaponsBasicClaw
+  name: research-technology-mawc-weapons-basic-claw
+  entityIcon: WeaponMawcClaw
+  discipline: MAWC
+  tier: 2
+  cost: 3000
+  recipeUnlocks:
+  - WeaponMawcClawMAWC
+  technologyPrerequisites:
+  - MAWCTechnologyBasic
+  position: 12, -15
 
 - type: technology
   id: MAWCTierTwoVouchers
@@ -74,16 +148,16 @@
 - type: technology
   id: MAWCSuits
   name: research-technology-mawc-suits
-  entityIcon: ClothingOuterHardsuitMAWCWidowmaker
+  entityIcon: ClothingOuterHardsuitMAWCIronclad
   discipline: MAWC
   tier: 2
   cost: 65000
   recipeUnlocks:
   - ClothingOuterHardsuitMAWCPillbugMAWC
-  - ClothingOuterHardsuitMAWCWidowmakerMAWC
+  - ClothingOuterHardsuitMAWCIroncladMAWC
   technologyPrerequisites:
   - UniversalMaterialResearchT2
-  position: 7, -16
+  position: 4, -15
 
 - type: technology
   id: MAWCMasks
@@ -97,7 +171,7 @@
   - ClothingMaskVisorMAWCNight
   technologyPrerequisites:
   - UniversalMaterialResearchT2
-  position: 7, -15
+  position: 3, -15
 
 - type: technology
   id: MAWCCyborgBasic
@@ -107,7 +181,6 @@
   tier: 2
   cost: 60000
   recipeUnlocks:
-  - BorgModuleMAWCStandardAssaultMini
   - BorgModuleMAWCMedic
   - BorgModuleMAWCMedicSurg
   - BorgModuleMAWCConstruction
@@ -115,7 +188,20 @@
   - BorgModuleMAWCToolset
   technologyPrerequisites:
   - UniversalMaterialResearchT2
-  position: 6, -15
+  position: 2, -15
+
+- type: technology
+  id: MAWCNeuroglia
+  name: research-technology-mawc-neuroglia
+  entityIcon: OrganMAWCNeuroglia
+  discipline: MAWC
+  tier: 2
+  cost: 3000
+  recipeUnlocks:
+  - AutosurgeonMAWCNeuroglia
+  technologyPrerequisites:
+  - MAWCTechnologyBasic
+  position: 8, -17
 
 - type: technology
   id: MAWCNeuroglia
@@ -131,20 +217,6 @@
   position: 7, -14
 
 ### T3
-- type: technology
-  id: MAWCWeaponsAdvanced
-  name: research-technology-mawc-weapons-advanced
-  entityIcon: WeaponRifleMAWCStonehenge
-  discipline: MAWC
-  tier: 3
-  cost: 65000
-  recipeUnlocks:
-  - WeaponRifleMAWCStonehengeMAWC
-  - WeaponMawcTalonMAWC
-  technologyPrerequisites:
-  - MAWCWeaponsBasic
-  - UniversalMaterialResearchT3
-  position: 6, -26
 
 - type: technology
   id: MAWCTierThreeVouchers
@@ -199,3 +271,67 @@
   technologyPrerequisites:
   - MAWCScrap
   position: -6, -28
+
+- type: technology
+  id: MAWCTechnologyAdvanced
+  name: research-technology-mawc-technology-advanced
+  entityIcon: SheetPlasteel
+  discipline: MAWC
+  tier: 3
+  cost: 35000
+  technologyPrerequisites:
+  - UniversalMaterialResearchT3
+  - MAWCTechnologyBasic
+  position: 13, -16
+
+- type: technology
+  id: MAWCWeaponsAdvancedStonehenge
+  name: research-technology-mawc-weapons-advanced-stonehenge
+  entityIcon: WeaponRifleMAWCStonehenge
+  discipline: MAWC
+  tier: 3
+  cost: 5000
+  recipeUnlocks:
+  - WeaponRifleMAWCStonehengeMAWC
+  technologyPrerequisites:
+  - MAWCTechnologyAdvanced
+  position: 15, -15
+
+- type: technology
+  id: MAWCWeaponsAdvancedTyphoon
+  name: research-technology-mawc-weapons-advanced-typhoon
+  entityIcon: WeaponMMGMAWCTyphoon
+  discipline: MAWC
+  tier: 3
+  cost: 5000
+  recipeUnlocks:
+  - WeaponMMGMAWCTyphoonMAWC
+  technologyPrerequisites:
+  - MAWCTechnologyAdvanced
+  position: 16, -15
+
+- type: technology
+  id: MAWCWeaponsAdvancedTalon
+  name: research-technology-mawc-weapons-advanced-talon
+  entityIcon: WeaponMawcTalon
+  discipline: MAWC
+  tier: 3
+  cost: 5000
+  recipeUnlocks:
+  - WeaponMawcTalonMAWC
+  technologyPrerequisites:
+  - MAWCTechnologyAdvanced
+  position: 17, -15
+
+- type: technology
+  id: MAWCWeaponsAdvancedReaper
+  name: research-technology-mawc-weapons-advanced-reaper
+  entityIcon: WeaponMawcReaper
+  discipline: MAWC
+  tier: 3
+  cost: 5000
+  recipeUnlocks:
+  - WeaponMawcReaperMAWC
+  technologyPrerequisites:
+  - MAWCTechnologyAdvanced
+  position: 18, -15
